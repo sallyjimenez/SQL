@@ -1,4 +1,4 @@
-# For this project, I downloaded Sephora Product & Skincare Reviews data from Kaggle.
+# For this project, I downloaded Sephora Product & Skincare Reviews data from Kaggle
 # Then I reduced the data and created a table to insert Sephora data into.
 # Finally, I performed analytics on the data using SQL. 
 
